@@ -1,5 +1,57 @@
 [
   {
+    "titre": "Claude saboterait-il volontairement certaines tâches ? Anthropic répond aux accusations",
+    "lien": "https://www.clubic.com/actualite-641719-claude-saboterait-il-volontairement-certaines-taches-anthropic-repond-aux-accusations.html",
+    "source": "Clubic",
+    "categorie": "Tech",
+    "langue": "fr",
+    "date": "2026-11-29",
+    "theme": "Modèles & produits IA",
+    "resume": "Accusée de saboter délibérément le travail de certains utilisateurs de Claude, Anthropic dément toute volonté de nuire. L’entreprise évoque un excès de prudence de ses modèles. Pourtant, plusieurs professionnels remettent en question la fiabilité de Claude.",
+    "pertinence": "Haute",
+    "score": 15,
+    "statut": "À lire"
+  },
+  {
+    "titre": "Instagram et Facebook perdent des artistes à cause de l’IA",
+    "lien": "https://www.clubic.com/actualite-641704-instagram-et-facebook-perdent-des-artistes-a-cause-de-l-ia.html",
+    "source": "Clubic",
+    "categorie": "Tech",
+    "langue": "fr",
+    "date": "2026-11-29",
+    "theme": "Société / usages",
+    "resume": "Des artistes indépendants, peintres ou photographes, ferment leurs comptes Instagram et Facebook ou retirent leurs œuvres de ces réseaux sociaux. Ils redoutent que Meta aspire leurs sites pour entraîner son IA, et perdent des clients au profit de copies générées par IA, selon…",
+    "pertinence": "Haute",
+    "score": 11,
+    "statut": "À lire"
+  },
+  {
+    "titre": "Cet ingénieur d'AWS fait parler un ordinateur de 1984 à l'IA, et il a un message fort pour les développeurs",
+    "lien": "https://www.clubic.com/actualite-641569-cet-ingenieur-d-aws-fait-parler-un-ordinateur-de-1984-a-l-ia-et-il-a-un-message-fort-pour-les-developpeurs.html",
+    "source": "Clubic",
+    "categorie": "Tech",
+    "langue": "fr",
+    "date": "2026-11-29",
+    "theme": "Modèles & produits IA",
+    "resume": "Un brillant ingénieur d'AWS fait dialoguer un ordinateur IBM de 1984 avec l'IA. Derrière la démonstration, Darko Mesaroš défend la conviction que l'intelligence artificielle ne tue pas le métier de développeur, mais change ce qu'on attend des juniors.",
+    "pertinence": "Moyenne",
+    "score": 8,
+    "statut": "À lire"
+  },
+  {
+    "titre": "Les femmes occupent 63 % des postes les plus exposés à l’IA",
+    "lien": "https://www.clubic.com/actualite-641713-les-femmes-occupent-63-des-postes-les-plus-exposes-a-l-ia.html",
+    "source": "Clubic",
+    "categorie": "Tech",
+    "langue": "fr",
+    "date": "2026-11-29",
+    "theme": "Société / usages",
+    "resume": "Parmi les quelque 4,5 millions de salariés français les plus exposés à l'IA générative, près de 63 % sont des femmes, contre 49,5 % dans l'ensemble des salariés. Les employés de la comptabilité, de l'administration et du secrétariat arrivent en tête de ce classement, établi par…",
+    "pertinence": "Moyenne",
+    "score": 6,
+    "statut": "À lire"
+  },
+  {
     "titre": "J'ai testé Claude Sheets sur trois tâches, et ça m'a permis de gagner des heures de travail, en seulement 10 minutes",
     "lien": "https://www.zdnet.fr/pratique/jai-teste-claude-sheets-sur-trois-taches-et-ca-ma-permis-de-gagner-des-heures-de-travail-en-seulement-10-minutes-508834.htm",
     "source": "ZDNet France",
@@ -21,6 +73,19 @@
     "date": "2026-11-28",
     "theme": "Modèles & produits IA",
     "resume": "OpenAI a porté plainte contre Apple vendredi devant un tribunal californien. Le créateur de ChatGPT accuse la firme de Cupertino de lui avoir volé des secrets commerciaux et de menacer les fournisseurs susceptibles de fabriquer ses futurs appareils, conçus avec Jony Ive…",
+    "pertinence": "Haute",
+    "score": 14,
+    "statut": "À lire"
+  },
+  {
+    "titre": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "lien": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+    "source": "TechCrunch",
+    "categorie": "Tech",
+    "langue": "en",
+    "date": "2026-11-28",
+    "theme": "Modèles & produits IA",
+    "resume": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
     "pertinence": "Haute",
     "score": 14,
     "statut": "À lire"
@@ -52,6 +117,58 @@
     "statut": "À lire"
   },
   {
+    "titre": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "lien": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+    "source": "TechCrunch",
+    "categorie": "Tech",
+    "langue": "en",
+    "date": "2026-11-28",
+    "theme": "Modèles & produits IA",
+    "resume": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "pertinence": "Haute",
+    "score": 12,
+    "statut": "À lire"
+  },
+  {
+    "titre": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "lien": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+    "source": "TechCrunch",
+    "categorie": "Tech",
+    "langue": "en",
+    "date": "2026-11-28",
+    "theme": "Modèles & produits IA",
+    "resume": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+    "pertinence": "Haute",
+    "score": 11,
+    "statut": "À lire"
+  },
+  {
+    "titre": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "lien": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+    "source": "Simon Willison",
+    "categorie": "IA",
+    "langue": "en",
+    "date": "2026-11-28",
+    "theme": "Modèles & produits IA",
+    "resume": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously…",
+    "pertinence": "Haute",
+    "score": 11,
+    "statut": "À lire"
+  },
+  {
+    "titre": "Le physicien Michael Nielsen retire de la circulation son manuel gratuit sur l'IA intitulé « Neural Networks and Deep Learning », après 13 ans : « Les labos de pointe en IA mettent en danger l'humanité »",
+    "lien": "https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite",
+    "source": "Developpez.com",
+    "categorie": "Tech",
+    "langue": "fr",
+    "date": "2026-11-28",
+    "theme": "Modèles & produits IA",
+    "resume": "Michael Nielsen a remplacé le contenu de son site officiel par un essai expliquant qu'il ne souhaitait plus contribuer à former de nouveaux chercheurs en intelligence artificielle. Sa décision se justifie par les données de l'actuel contexte fait de risques en lien avec les…",
+    "pertinence": "Haute",
+    "score": 10,
+    "statut": "À lire"
+  },
+  {
     "titre": "Pourquoi ChatGPT finit-il (trop) souvent par faire exactement ce que vous lui avez demandé de ne pas faire ?",
     "lien": "https://www.clubic.com/actualite-641515-pourquoi-chatgpt-finit-il-trop-souvent-par-faire-exactement-ce-que-vous-lui-avez-demande-de-ne-pas-faire.html",
     "source": "Clubic",
@@ -62,6 +179,32 @@
     "resume": "Vous lui avez demandé de faire court ou de ne jamais utiliser de listes à puces, mais ChatGPT a fini par oublier vos consignes. Dans notre nouvelle vidéo, on vous explique pourquoi les IA perdent le fil de nos conversations et comment éviter d'en arriver là.",
     "pertinence": "Moyenne",
     "score": 8,
+    "statut": "À lire"
+  },
+  {
+    "titre": "7 Pro Tips to Get More Out of the Google Health App",
+    "lien": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app",
+    "source": "Wired",
+    "categorie": "Tech",
+    "langue": "en",
+    "date": "2026-11-28",
+    "theme": "Société / usages",
+    "resume": "Google has replaced the fitness tracking software for your Fitbit or Wear OS watch with an app called Google Health. Here’s how to make it do more than just the basics.",
+    "pertinence": "Moyenne",
+    "score": 8,
+    "statut": "À lire"
+  },
+  {
+    "titre": "College Board confirms data breach after unauthorized password changes",
+    "lien": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes",
+    "source": "BleepingComputer",
+    "categorie": "Cyber",
+    "langue": "en",
+    "date": "2026-11-28",
+    "theme": "Cybersécurité",
+    "resume": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+    "pertinence": "Moyenne",
+    "score": 7,
     "statut": "À lire"
   },
   {
@@ -78,6 +221,32 @@
     "statut": "À lire"
   },
   {
+    "titre": "Les Européens utilisent l'IA dans leur travail autant que les Américains",
+    "lien": "https://www.clubic.com/actualite-641692-les-europeens-utilisent-l-ia-dans-leur-travail-autant-que-les-americains.html",
+    "source": "Clubic",
+    "categorie": "Tech",
+    "langue": "fr",
+    "date": "2026-11-28",
+    "theme": "Société / usages",
+    "resume": "Les Européens se sont autant saisis de l'outil de l'IA que les Américains. C'est ce que montre une nouvelle étude de la banque centrale européenne.",
+    "pertinence": "Moyenne",
+    "score": 6,
+    "statut": "À lire"
+  },
+  {
+    "titre": "Les puces Nvidia les plus puissantes découvertes en Chine sur un site lié à Alice Huang",
+    "lien": "https://www.clubic.com/actualite-641674-les-puces-nvidia-les-plus-puissantes-decouvertes-en-chine-sur-un-site-lie-a-alice-huang.html",
+    "source": "Clubic",
+    "categorie": "Tech",
+    "langue": "fr",
+    "date": "2026-11-28",
+    "theme": "Infrastructure",
+    "resume": "Alice Huang a semble-t-il bien aidé à faire passer les puces les plus puissantes de NVIDIA en Chine. C'est ce que pointent du doigt de nouvelles informations.",
+    "pertinence": "Moyenne",
+    "score": 6,
+    "statut": "À lire"
+  },
+  {
     "titre": "Le Pentagone assure que ses systèmes informatiques sont « sûrs et sécurisés », après une possible cyberattaque annoncée par des médias",
     "lien": "https://www.lemonde.fr/international/article/2026/11/28/le-pentagone-assure-que-ses-systemes-informatiques-sont-surs-et-securises-apres-une-possible-cyberattaque-annoncee-par-des-medias_6816072_3210.html",
     "source": "Le Monde Pixels",
@@ -88,6 +257,19 @@
     "resume": "L’agence Reuters puis NBC News ont avancé que le cloud de l’armée de l’air avait été piraté, exposant possiblement « des informations militaires sensibles ».",
     "pertinence": "Moyenne",
     "score": 5,
+    "statut": "À lire"
+  },
+  {
+    "titre": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+    "lien": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat",
+    "source": "BleepingComputer",
+    "categorie": "Cyber",
+    "langue": "en",
+    "date": "2026-11-28",
+    "theme": "Cybersécurité",
+    "resume": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+    "pertinence": "Basse",
+    "score": 3,
     "statut": "À lire"
   },
   {
@@ -117,6 +299,19 @@
     "statut": "À lire"
   },
   {
+    "titre": "Google souhaite créer une chaîne de télévision générée par IA dont vous seriez la vedette, avec des publicités, basée sur vos données personnelles collectées par l'entreprise",
+    "lien": "https://intelligence-artificielle.developpez.com/actu/389540/Google-souhaite-creer-une-chaine-de-television-generee-par-IA-dont-vous-seriez-la-vedette-avec-des-publicites-basee-sur-vos-donnees-personnelles-collectees-par-l-entreprise",
+    "source": "Developpez.com",
+    "categorie": "Tech",
+    "langue": "fr",
+    "date": "2026-11-27",
+    "theme": "Société / usages",
+    "resume": "Google a déposé un brevet pour une chaîne de télévision entièrement dédiée à un seul utilisateur, baptisée « My Channel », qui diffuserait 24 heures sur 24 un flux continu d'émissions générées par l'intelligence artificielle (IA) où l'utilisateur serait le protagoniste. Le…",
+    "pertinence": "Haute",
+    "score": 18,
+    "statut": "À lire"
+  },
+  {
     "titre": "Alon Horev (VAST Data) : « Notre travail avec Nvidia consiste à simplifier l'ensemble de la pile technologique de l'IA»",
     "lien": "https://www.lemondeinformatique.fr/donnees-ia/alon-horev-vast-data-notre-travai",
     "source": "Le Monde Informatique",
@@ -127,6 +322,32 @@
     "resume": "Alors que les besoins en infrastructures dédiées à l'IA explosent, VAST Data renforce ses liens avec Nvidia et accompagne de nouveaux acteurs comme Mistral. Alon Horev, CTO de VAST Data revient sur l'évolution de ce partenariat, les enjeux du déploiement de l'IA en entreprise et…",
     "pertinence": "Haute",
     "score": 16,
+    "statut": "À lire"
+  },
+  {
+    "titre": "« Non, je ne pense pas que nous devrions abandonner le libre arbitre humain aux systèmes d'IA, et il est absurde de suggérer le contraire », écrit Dario Amodei, PDG d'Anthropic",
+    "lien": "https://intelligence-artificielle.developpez.com/actu/389541/-Non-je-ne-pense-pas-que-nous-devrions-abandonner-le-libre-arbitre-humain-aux-systemes-d-IA-et-il-est-absurde-de-suggerer-le-contraire-ecrit-Dario-Amodei-PDG-d-Anthropic",
+    "source": "Developpez.com",
+    "categorie": "Tech",
+    "langue": "fr",
+    "date": "2026-11-27",
+    "theme": "Modèles & produits IA",
+    "resume": "Dario Amodei, PDG d'Anthropic, a réfuté les allégations selon lesquelles il souhaiterait que l'humanité cède son libre arbitre à l'IA. Dans un message publié sur X, Amodei a répondu à un article d'Axios affirmant qu'au sein d'Anthropic, l'opinion courante était que les humains…",
+    "pertinence": "Haute",
+    "score": 14,
+    "statut": "À lire"
+  },
+  {
+    "titre": "Anthropic Claude permet désormais d'installer un artefact comme une véritable application sur Mac ou Windows, sans écrire de code, avec sa propre icône et sa propre fenêtre",
+    "lien": "https://intelligence-artificielle.developpez.com/actu/389539/Anthropic-Claude-permet-desormais-d-installer-un-artefact-comme-une-veritable-application-sur-Mac-ou-Windows-sans-ecrire-de-code-avec-sa-propre-icone-et-sa-propre-fenetre",
+    "source": "Developpez.com",
+    "categorie": "Tech",
+    "langue": "fr",
+    "date": "2026-11-27",
+    "theme": "Modèles & produits IA",
+    "resume": "Anthropic permet désormais aux utilisateurs de Claude de transformer leurs artefacts en applications de bureau pour Mac et Windows. La fonctionnalité « Installer en tant qu'application » est en cours de déploiement en version bêta sur tous les forfaits Claude, y compris la…",
+    "pertinence": "Haute",
+    "score": 14,
     "statut": "À lire"
   },
   {
@@ -442,6 +663,45 @@
     "statut": "À lire"
   },
   {
+    "titre": "La tarification par surveillance exploite l'IA et les données personnelles pour majorer les prix selon le profil. Elle expose certains consommateurs à des prix inéquitables, voire discriminatoires",
+    "lien": "https://web.developpez.com/actu/389564/La-tarification-par-surveillance-exploite-l-IA-et-les-donnees-personnelles-pour-majorer-les-prix-selon-le-profil-Elle-expose-certains-consommateurs-a-des-prix-inequitables-voire-discriminatoires",
+    "source": "Developpez.com",
+    "categorie": "Tech",
+    "langue": "fr",
+    "date": "2026-11-27",
+    "theme": "Société / usages",
+    "resume": "La tarification par surveillance suscite l'attention croissante des régulateurs. Cette méthode algorithmique s'appuie sur l'historique de navigation, la localisation et le profil démographique, ce qui rend l'évaluation de la juste valeur des biens extrêmement difficile pour les…",
+    "pertinence": "Moyenne",
+    "score": 8,
+    "statut": "À lire"
+  },
+  {
+    "titre": "New York interdit les jouets dotés d'IA pendant cinq ans, les législateurs évoquant la poupée « Talky Tina » de la série « La Quatrième Dimension », qui faisait froid dans le dos",
+    "lien": "https://intelligence-artificielle.developpez.com/actu/389543/New-York-interdit-les-jouets-dotes-d-IA-pendant-cinq-ans-les-legislateurs-evoquant-la-poupee-Talky-Tina-de-la-serie-La-Quatrieme-Dimension-qui-faisait-froid-dans-le-dos",
+    "source": "Developpez.com",
+    "categorie": "Tech",
+    "langue": "fr",
+    "date": "2026-11-27",
+    "theme": "Société / usages",
+    "resume": "Les jouets dotés d'IA ne pourront plus être vendus à New York pendant cinq ans, après que la gouverneure Hochul a promulgué une interdiction générale visant ces produits qu'elle a qualifiés de « nocifs pour vos enfants ». L'interdiction entrera en vigueur à la mi-février et…",
+    "pertinence": "Moyenne",
+    "score": 8,
+    "statut": "À lire"
+  },
+  {
+    "titre": "SAP envisage de supprimer au moins 10 000 postes, soit environ 9 % de ses effectifs, dans une restructuration liée à l'IA, touchant particulièrement les départements Produits, Ingénierie et Ventes",
+    "lien": "https://intelligence-artificielle.developpez.com/actu/389542/SAP-envisage-de-supprimer-au-moins-10-000-postes-soit-environ-9-pourcent-de-ses-effectifs-dans-une-restructuration-liee-a-l-IA-touchant-particulierement-les-departements-Produits-Ingenierie-et-Ventes",
+    "source": "Developpez.com",
+    "categorie": "Tech",
+    "langue": "fr",
+    "date": "2026-11-27",
+    "theme": "Société / usages",
+    "resume": "SAP s'apprête à supprimer au moins 10 000 emplois dans le cadre de la réorganisation de son activité logicielle axée sur l'IA, selon Bloomberg, citant des sources proches du dossier. Cela représenterait au moins 9 % des effectifs de l'entreprise allemande, qui emploie plus de…",
+    "pertinence": "Moyenne",
+    "score": 8,
+    "statut": "À lire"
+  },
+  {
     "titre": "Victime d’une cyberattaque, l’Agence France-Presse ferme brutalement l’accès à une de ses plateformes : voici ce que l’on sait",
     "lien": "https://www.numerama.com/cyberguerre/2385847-victime-dune-cyberattaque-lagence-france-presse-ferme-brutalement-lacces-a-une-de-ses-plateformes-voici-ce-que-lon-sait.html",
     "source": "Numerama Cyberguerre",
@@ -684,6 +944,19 @@
     "date": "2026-11-27",
     "theme": "Cybersécurité",
     "resume": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
+    "pertinence": "Moyenne",
+    "score": 6,
+    "statut": "À lire"
+  },
+  {
+    "titre": "UK government rejects national consultation on AI datacenters",
+    "lien": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
+    "source": "The Register",
+    "categorie": "Tech",
+    "langue": "en",
+    "date": "2026-11-27",
+    "theme": "Infrastructure",
+    "resume": "Ministers point to project-level environmental checks as petition passes 39,000 signatures",
     "pertinence": "Moyenne",
     "score": 6,
     "statut": "À lire"
